@@ -12,7 +12,7 @@
 <header class="doc-top"><a href="../"><img src="../icon-hero.png?v=5724e4657d" width="56" height="56" alt="">Sailmode</a></header>
 <main class="doc">
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: November 2026</p>
+  <p class="updated">Last updated: 29 November 2026</p>
   <p class="lead">In short: Sailmode doesn't collect your personal data. Your Mac's screen and sound, what you type and what you dictate go straight between your iPhone or iPad and your Mac, end-to-end encrypted. They never pass through a server of ours, because there is none. This website sets no cookies and doesn't track you; it only counts visits, without knowing who you are.</p>
 
   <h2>I. Privacy Policy for Sailmode</h2>
@@ -27,11 +27,21 @@
   <h3>Pairing through iCloud</h3>
   <p>If you're signed in to iCloud, your iPhone or iPad and your Mac each save a small record in your own private iCloud database so they can find each other: the device's name, its network addresses, and the keys your devices use to recognize each other. These records are end-to-end encrypted with keys in your iCloud Keychain, so neither Apple nor we can read them. Apple stores them as part of your iCloud account under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. A device found this way still needs your approval on the Mac before it can connect.</p>
 
-  <h3>Dictation</h3>
-  <p>Dictation turns your voice into text on your iPhone or iPad, with Apple's speech models or, if you choose it, the Parakeet model. Your voice never leaves the device; only the text goes to your Mac, over the same encrypted connection. Parakeet is optional and downloaded once from Hugging Face (Hugging Face, Inc., USA) when you choose to download it. Like any server you download from, Hugging Face sees your IP address; no audio or text is sent. See <a href="https://huggingface.co/privacy">Hugging Face's privacy policy</a>.</p>
+  <h3>Your voice</h3>
+  <p>Dictation and voice commands turn your voice into text on your iPhone or iPad, with Apple's speech models or, if you choose it, the Parakeet model, and a voice command is understood there too. Your voice stays on the device; only the text, or what a command asks for, goes to your Mac, over the same encrypted connection.</p>
+  <p>If you choose Microphone for your Mac instead, your iPhone or iPad becomes your Mac's microphone: while its mic is on, its sound goes to your Mac over the same encrypted connection, for the app you speak to there. It goes nowhere else, and Sailmode doesn't record it. What that app does with it is up to that app.</p>
+  <p>Parakeet is optional and downloaded once from Hugging Face (Hugging Face, Inc., USA) when you choose to download it. Like any server you download from, Hugging Face sees your IP address; no audio or text is sent. See <a href="https://huggingface.co/privacy">Hugging Face's privacy policy</a>.</p>
+
+  <h3>Unlocking your Mac with Face ID or Touch ID</h3>
+  <p>If you turn on Unlock your Mac, your iPhone or iPad keeps your Mac's password in its keychain: on that device only, never in iCloud, and readable only after Face ID or Touch ID. When your Mac's lock screen shows, Sailmode sends the password over the encrypted connection and your Mac types it there. Your Mac doesn't keep it, and neither device writes it to a log. You can remove it at any time with Forget Password in Sailmode's settings.</p>
 
   <h3>Permissions</h3>
-  <p>The applications ask for the permissions they need: the microphone for dictation and the local network to reach your Mac on iPhone and iPad; Screen &amp; System Audio Recording and Accessibility on the Mac, so your iPhone or iPad can show the screen, play its sound, type, click and scroll. They're used only for these features, and you can turn each one off in Settings at any time.</p>
+  <p>The applications ask only for the permissions they need.</p>
+  <ul>
+    <li>On iPhone and iPad: the local network, to reach your Mac; the camera, to scan the pairing code your Mac shows (its picture is only read for the code and isn't kept); the microphone and speech recognition, for dictation, voice commands and Microphone for your Mac; and Face ID or Touch ID, if you turn on Unlock your Mac or Lock Sailmode.</li>
+    <li>On the Mac: Screen &amp; System Audio Recording and Accessibility (named Device Control and Data Access on newer versions of macOS), so your iPhone or iPad can show the screen, play its sound, type, click and scroll.</li>
+  </ul>
+  <p>They're used only for these features, and you can turn each one off in Settings at any time.</p>
 
   <h3>Tailscale</h3>
   <p>If you use Tailscale to reach your Mac away from home, the connection runs through your own Tailscale network. Where your devices can't reach each other directly, Tailscale may relay the connection through its servers; it stays encrypted end to end and Tailscale can't read it. Tailscale's own <a href="https://tailscale.com/privacy-policy">privacy policy</a> applies to Tailscale.</p>
@@ -40,7 +50,7 @@
   <p>Sailmode for Mac checks for updates once a day and downloads them from GitHub (GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA). GitHub sees your IP address and the version of Sailmode you have, as with any download; nothing else is sent. You can turn this off with Check every day in Sailmode's settings.</p>
 
   <h3>App Store</h3>
-  <p>Sailmode for iPhone and iPad is distributed through Apple's App Store, and any purchase is handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>; we don't receive your payment details. If you've chosen to share analytics with app developers in the settings of your iPhone or iPad, Apple shares anonymous crash reports and usage statistics with us. You can change this in Settings → Privacy &amp; Security → Analytics &amp; Improvements.</p>
+  <p>Sailmode for iPhone and iPad is distributed through Apple's App Store, and any purchase is handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>; we don't receive your payment details. If you've chosen to share analytics with app developers in the settings of your iPhone or iPad, Apple shares anonymous crash reports and usage statistics with us. You can change this in Settings → Privacy &amp; Security → Analytics &amp; Improvements. If you test Sailmode through TestFlight, Apple also shares with us the crash reports and feedback you send, with details of your device, and your email address if you were invited by email or chose to share it.</p>
 
   <h3>Your Rights</h3>
   <p>Since our applications do not collect any personal data, there is no personal data to access, correct, or delete. If you have questions or concerns about your data in relation to our applications, you can contact us at <a href="mailto:support@licht.camera">support@licht.camera</a>.</p>
@@ -80,11 +90,11 @@
   <p>If we process data in a third country (i.e., outside the European Union (EU) or the European Economic Area (EEA)), or this occurs in the context of using third-party services or disclosure or transfer of data to third parties, this only takes place if it is to fulfill our (pre)contractual obligations, based on your consent, due to a legal obligation, or on the basis of our legitimate interests, and only in the presence of the special conditions of Art. 44 et seq. GDPR, such as an adequacy decision of the European Commission (e.g., for the USA under the EU-U.S. Data Privacy Framework) or standard contractual clauses.</p>
 
   <h3>Revocation of Your Consent to Data Processing</h3>
-  <p>Many data processing operations are only possible with your express consent. You can revoke consent at any time. The legality of the data processing carried out until the revocation remains unaffected by the revocation.</p>
+  <p>This website doesn't ask for your consent to any data processing. Where processing is based on your consent, for example in an email exchange with us, you can revoke that consent at any time. The legality of the data processing carried out until the revocation remains unaffected by the revocation.</p>
 
   <h3>Right to Object to Data Collection in Special Cases and to Direct Marketing (Art. 21 GDPR)</h3>
   <p>If the data processing is based on Art. 6 para. 1 lit. e or f GDPR, you have the right at any time to object to the processing of your personal data for reasons arising from your particular situation; this also applies to profiling based on these provisions. The respective legal basis on which processing is based can be found in this privacy policy. If you object, we will no longer process your personal data concerned unless we can demonstrate compelling legitimate grounds for the processing that override your interests, rights, and freedoms, or the processing is for the establishment, exercise, or defense of legal claims (objection under Art. 21 para. 1 GDPR).</p>
-  <p>If your personal data is processed for direct marketing purposes, you have the right to object at any time to the processing of personal data concerning you for the purpose of such advertising; this also applies to profiling to the extent that it is associated with such direct marketing. If you object, your personal data will subsequently no longer be used for direct marketing purposes (objection under Art. 21 para. 2 GDPR).</p>
+  <p>We don't use personal data for direct marketing. Should that ever change, you can object to it at any time, and your data will then no longer be used for it (objection under Art. 21 para. 2 GDPR).</p>
 
   <h3>Right of Appeal to the Competent Supervisory Authority</h3>
   <p>In the event of breaches of the GDPR, data subjects have a right of appeal to a supervisory authority, in particular in the member state of their habitual residence, their place of work, or the place of the alleged infringement. The right of appeal exists without prejudice to other administrative or judicial remedies.</p>
@@ -118,7 +128,7 @@
   <p>The use of contact information published under the obligation to provide a legal notice for the purpose of sending unsolicited advertising and informational materials is hereby objected to. The operators of the pages expressly reserve the right to take legal action in the event of the unsolicited sending of advertising information, such as spam emails.</p>
 
   <h2>Changes to This Policy</h2>
-  <p>We may update this policy from time to time. Any changes will be posted on this page with an updated date. Your continued use of the applications after any changes constitutes your acceptance of the revised policy.</p>
+  <p>We may update this policy, for example when the applications or this website change. The current version is always on this page, with the date it was last changed.</p>
 </main>
 <footer class="legal-links">
   <a href="../terms/">Terms of Use</a>
